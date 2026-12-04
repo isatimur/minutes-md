@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Minutes MD",
+      "description": "Turn rough meeting notes into clean, signed-off minutes.",
+      "skills": ["minutes-md"]
+    }
+  ]
+}

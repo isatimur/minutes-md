@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/isatimur/minutes-md/main/schema/minutes-md.schema.json",
+  "title": "Minutes MD",
+  "description": "One meeting: who came, what was discussed, what was decided, who does what by when. Write it as YAML, Markdown with YAML front matter, or JSON.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["meeting", "date", "items"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "meeting": { "type": "string", "minLength": 1, "maxLength": 120, "description": "Name of the meeting, such as Committee meeting." },
+    "organisation": { "type": "string", "maxLength": 80 },
+    "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "YYYY-MM-DD. The engine also checks that it is a real date." },
+    "start": { "type": "string", "pattern": "^([01]\\d|2[0-3]):[0-5]\\d$", "description": "HH:MM, 24-hour." },
+    "end": { "type": "string", "pattern": "^([01]\\d|2[0-3]):[0-5]\\d$", "description": "HH:MM, 24-hour." },
+    "venue": { "type": "string", "maxLength": 120 },
+    "chair": { "type": "string", "maxLength": 80 },
+    "secretary": { "type": "string", "maxLength": 80 },
+    "attendees": { "$ref": "#/$defs/people" },
+    "apologies": { "$ref": "#/$defs/people" },
+    "also_present": { "$ref": "#/$defs/people" },
+    "quorum": { "type": "integer", "minimum": 1, "maximum": 1000, "description": "How many members must be present." },
+    "status": { "enum": ["draft", "approved"] },
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 40,
+      "items": { "$ref": "#/$defs/item" }
+    },
+    "next_meeting": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+        "start": { "type": "string", "pattern": "^([01]\\d|2[0-3]):[0-5]\\d$" },
+        "venue": { "type": "string", "maxLength": 120 }
+      }
+    },
+    "theme": { "enum": ["parish", "startup", "residents", "register", "club"] },
+    "paper": { "enum": ["a4", "letter"] },
+    "lang": { "type": "string", "pattern": "^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$", "description": "Language tag. ar, he, fa and ur set the page right to left." },
+    "labels": {
+      "type": "object",
+      "description": "Override any printed word, such as { present: \"Here\" }.",
+      "additionalProperties": { "type": "string", "maxLength": 80 }
+    }
+  },
+  "$defs": {
+    "person": {
+      "oneOf": [
+        { "type": "string", "minLength": 1, "maxLength": 80 },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["name"],
+          "properties": {
+            "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+            "role": { "type": "string", "maxLength": 60 }
+          }
+        }
+      ]
+    },
+    "people": { "type": "array", "maxItems": 60, "items": { "$ref": "#/$defs/person" } },
+    "item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title"],
+      "properties": {
+        "title": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "discussion": { "type": "string", "maxLength": 4000, "description": "A blank line starts a paragraph. Lines that start with \"- \" form a list." },
+        "decisions": { "type": "array", "maxItems": 20, "items": { "type": "string", "minLength": 1, "maxLength": 400 } },
+        "actions": {
+          "type": "array",
+          "maxItems": 20,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["task"],
+            "properties": {
+              "task": { "type": "string", "minLength": 1, "maxLength": 300 },
+              "owner": { "type": "string", "maxLength": 80 },
+              "due": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+            }
+          }
+        },
+        "motions": {
+          "type": "array",
+          "maxItems": 20,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["motion"],
+            "properties": {
+              "motion": { "type": "string", "minLength": 1, "maxLength": 400 },
+              "mover": { "type": "string", "maxLength": 80 },
+              "seconder": { "type": "string", "maxLength": 80 },
+              "for": { "type": "integer", "minimum": 0 },
+              "against": { "type": "integer", "minimum": 0 },
+              "abstain": { "type": "integer", "minimum": 0 },
+              "result": { "enum": ["carried", "lost", "tied", "withdrawn", "deferred"] }
+            }
+          }
+        }
+      }
+    }
+  }
+}

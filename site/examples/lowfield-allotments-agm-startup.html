@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minutes · Annual general meeting</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&amp;family=JetBrains+Mono:wght@400;500;700&amp;family=Noto+Sans+Arabic:wght@400..700&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:18mm 20mm 20mm}
+@page{@bottom-left{content:"Lowfield Allotment Society · Annual general meeting";font:500 7.5pt "JetBrains Mono",monospace;color:#5b636e}@bottom-right{content:"Page " counter(page) " of " counter(pages);font:500 7.5pt "JetBrains Mono",monospace;color:#0d1117}}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#e4e3df;padding:36px 12px 20px;min-height:100vh}
+.doc{position:relative;width:var(--w);max-width:100%;margin:0 auto 36px;background:#fff;padding:var(--pad);font-size:10pt;
+  box-shadow:0 1px 2px rgba(0,0,0,.08),0 18px 44px rgba(0,0,0,.16);overflow-wrap:anywhere;hyphens:manual}
+.doc ul,.doc ol{list-style:none}
+.doc table{width:100%;border-collapse:collapse}
+.doc th{text-align:start;font-weight:inherit}
+.doc dl,.doc dd{margin:0}
+.doc h1,.doc h2{font-size:inherit;font-weight:inherit}
+.m-meta{display:flex;flex-wrap:wrap}
+.m-people{display:flex;flex-wrap:wrap}
+.m-motion,.m-sig,.m-close,.m-table tr,.m-decs li,.m-acts li,.m-meta>div,.m-list li{break-inside:avoid}
+.doc[dir=rtl] *{letter-spacing:0!important;text-transform:none!important;font-style:normal!important;font-variant:normal!important}
+.m-missing{color:#b3261e}
+.m-ref,.m-owner,.m-due,.m-tag{white-space:nowrap}
+.m-item>.m-item-h,.m-reg>h2,.m-people h2{break-after:avoid}
+.m-disc p,.m-disc li{orphans:3;widows:3}
+.m-disc ul li{position:relative;padding-inline-start:1.3em}
+.m-disc ul li::before{content:"";position:absolute;inset-inline-start:.2em;top:.62em;width:.34em;height:.34em;border-radius:50%;background:currentColor;opacity:.7}
+.m-disc p+p,.m-disc p+ul,.m-disc ul+p{margin-top:.55em}
+.m-bar{display:flex;overflow:hidden}
+.m-bar i{display:block;min-width:0}
+.m-sigline{display:block}
+.preview{display:flex;flex-direction:column;align-items:center;gap:14px;flex:none}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+.previews{display:flex;flex-wrap:wrap;gap:36px;justify-content:center;align-items:flex-start}
+.pv{overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.08),0 14px 36px rgba(0,0,0,.14);background:#fff}
+.pv .doc{zoom:var(--zoom);margin:0;box-shadow:none;width:var(--w);height:var(--h);overflow:hidden;max-width:none}
+@media (max-width:820px){.doc{padding:7vw}}
+@media print{
+  html,body{background:none}
+  body{padding:0;min-height:0}
+  .doc{width:auto;max-width:none;margin:0;padding:0;box-shadow:none;overflow:visible}
+}
+
+.theme-startup{font-family:"Instrument Sans","Noto Sans Arabic",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:9.8pt;line-height:1.48;color:#0d1117}
+.theme-startup .m-head{padding-bottom:6.5mm;margin-bottom:6mm;border-bottom:2.5px solid #0d1117}
+.theme-startup .m-org{display:inline-flex;align-items:center;gap:2.2mm;font-family:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,monospace;font-size:7.8pt;font-weight:500;letter-spacing:.09em;text-transform:uppercase;margin-bottom:6mm}
+.theme-startup .m-org::before{content:"";width:2.8mm;height:2.8mm;background:#d3f53c;border:1.5px solid #0d1117}
+.theme-startup .m-title{display:block}
+.theme-startup .m-word{display:block;font-weight:700;font-size:42pt;letter-spacing:-.04em;line-height:.92}
+.theme-startup .m-meeting{display:block;font-size:15pt;font-weight:500;color:#5b636e;letter-spacing:-.012em;margin-top:2.6mm;line-height:1.2}
+.theme-startup .m-status{display:inline-block;margin-top:4mm;font-family:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,monospace;font-size:7.5pt;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:#d3f53c;border:1.5px solid #0d1117;padding:.9mm 2.4mm}
+.theme-startup .m-status-approved{background:#0d1117;color:#fff}
+.theme-startup .m-meta{display:grid;grid-template-columns:1.35fr .9fr 1.45fr;gap:4mm 5mm;margin-top:7mm}
+.theme-startup .m-meta div{border-top:1.5px solid #0d1117;padding-top:1.6mm}
+.theme-startup .m-meta dt{font-family:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,monospace;font-size:6.8pt;letter-spacing:.1em;text-transform:uppercase;color:#5b636e}
+.theme-startup .m-meta dd{font-weight:600;font-size:10pt;margin-top:.6mm}
+.theme-startup .m-people{gap:5mm 8mm;margin-bottom:5mm}
+.theme-startup .m-list{flex:1 1 42%}
+.theme-startup .m-present{flex:1 1 100%}
+.theme-startup .m-list h2{font-family:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,monospace;font-size:7pt;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:#5b636e;margin-bottom:2mm}
+.theme-startup .m-count{display:inline-block;min-width:4.6mm;text-align:center;background:#d3f53c;color:#0d1117;border-radius:99px;padding:0 1.3mm;margin-inline-start:1mm;font-weight:700}
+.theme-startup .m-list ul{display:flex;flex-wrap:wrap;gap:1.5mm}
+.theme-startup .m-list li{display:inline-flex;align-items:baseline;gap:1.6mm;border:1px solid #e1e4e8;border-radius:99px;padding:.7mm 3mm;font-size:9.2pt;background:#fff}
+.theme-startup .m-pn{font-weight:600}
+.theme-startup .m-pr{color:#5b636e;font-size:8.2pt}
+.theme-startup .m-quorum{flex:1 1 100%;font-family:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,monospace;font-size:7.5pt;color:#5b636e;margin-top:1mm}
+.theme-startup .m-quorum .m-k{text-transform:uppercase;letter-spacing:.08em;color:#0d1117}
+.theme-startup .m-item{position:relative;padding:5mm 0 1mm;padding-inline-start:18mm;margin-top:4.5mm;border-top:1px solid #e1e4e8}
+.theme-startup .m-no{position:absolute;inset-inline-start:0;top:4.2mm;font-family:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,monospace;font-weight:700;font-size:21pt;line-height:1;letter-spacing:-.06em}
+.theme-startup .m-item-t{display:block;font-weight:700;font-size:13pt;letter-spacing:-.018em;line-height:1.2;margin-bottom:1.8mm}
+.theme-startup .m-disc{color:#262c34}
+.theme-startup .m-motion{background:#f5f6f3;border-radius:2.2mm;padding:3mm 3.6mm;margin-top:3mm}
+.theme-startup .m-tag{display:inline-block;font-family:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,monospace;font-size:6.6pt;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:#0d1117;color:#fff;padding:.5mm 1.8mm;border-radius:.8mm;margin-inline-end:2.4mm;vertical-align:.12em}
+.theme-startup .m-motion-x{font-weight:600}
+.theme-startup .m-motion-by{font-size:8.8pt;color:#5b636e;margin-top:1mm}
+.theme-startup .m-by{margin-inline-end:5mm}
+.theme-startup .m-by i{font-style:normal}
+.theme-startup .m-by b{color:#0d1117;font-weight:600}
+.theme-startup .m-vote{display:flex;flex-wrap:wrap;align-items:center;gap:1.5mm 4.5mm;margin-top:2.4mm}
+.theme-startup .m-result{font-family:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,monospace;font-size:7.4pt;font-weight:700;letter-spacing:.09em;text-transform:uppercase;background:#d3f53c;border:1.5px solid #0d1117;padding:.5mm 2.2mm}
+.theme-startup .m-r-lost .m-result{background:#ffd8d0}
+.theme-startup .m-r-tied .m-result,.theme-startup .m-r-deferred .m-result,.theme-startup .m-r-withdrawn .m-result{background:#fff}
+.theme-startup .m-n{display:inline-flex;align-items:baseline;gap:1.4mm}
+.theme-startup .m-n i{font-style:normal;font-size:8.3pt;color:#5b636e}
+.theme-startup .m-n b{font-family:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,monospace;font-weight:700;font-size:10pt}
+.theme-startup .m-ref{font-family:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,monospace;font-size:7pt;font-weight:700;letter-spacing:.05em;background:#0d1117;color:#fff;border-radius:99px;padding:.5mm 2.3mm;margin-inline-start:auto;flex:none}
+.theme-startup .m-bar{flex:1 1 100%;height:2mm;gap:.7mm;margin-top:.8mm;order:10}
+.theme-startup .m-bar i{border-radius:1mm}
+.theme-startup .m-bar .f{background:#0d1117}
+.theme-startup .m-bar .x{background:#c3c8ce}
+.theme-startup .m-bar .a{background:#ec4a2c}
+.theme-startup .m-decs li{display:flex;align-items:baseline;gap:2.4mm;margin-top:2.6mm}
+.theme-startup .m-decs .m-ref{order:-1;margin:0}
+.theme-startup .m-decs .m-tag{display:none}
+.theme-startup .m-dec-t{font-weight:600;background:linear-gradient(to top,#d3f53c 42%,transparent 42%);box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:0 .6mm}
+.theme-startup .m-acts li{display:grid;grid-template-columns:auto 1fr auto;align-items:baseline;gap:2.4mm;margin-top:2.6mm;padding:1.8mm 0 0;border-top:1px dashed #cdd1d6}
+.theme-startup .m-acts .m-ref{margin:0;background:#fff;color:#0d1117;border:1.5px solid #0d1117}
+.theme-startup .m-acts .m-tag{display:none}
+.theme-startup .m-act-who{display:inline-flex;align-items:baseline;gap:2.4mm}
+.theme-startup .m-owner{background:#0d1117;color:#fff;border-radius:99px;padding:.4mm 2.5mm;font-size:8pt;font-weight:600}
+.theme-startup .m-due{font-family:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,monospace;font-size:7.8pt;color:#5b636e}
+.theme-startup .m-missing{background:#fff1ee;color:#ec4a2c;border:1px solid #ec4a2c;border-radius:99px;padding:.3mm 2.4mm;font-family:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,monospace;font-size:7.2pt;font-weight:500}
+.theme-startup .m-reg{margin-top:9mm}
+.theme-startup .m-reg h2{display:flex;align-items:center;gap:2.4mm;font-family:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,monospace;font-size:8pt;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:2.6mm}
+.theme-startup .m-reg h2::before{content:"";width:2.8mm;height:2.8mm;background:#d3f53c;border:1.5px solid #0d1117}
+.theme-startup .m-table{font-size:9.2pt}
+.theme-startup .m-table th{font-family:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,monospace;font-size:6.6pt;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:#5b636e;padding:1.4mm 2mm;border-bottom:1.5px solid #0d1117}
+.theme-startup .m-table td{padding:2.2mm 2mm;vertical-align:top;border-bottom:1px solid #e1e4e8}
+.theme-startup .m-table .c-ref{width:13mm}
+.theme-startup .m-table .c-item{width:13mm;font-family:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,monospace;color:#5b636e}
+.theme-startup .m-table .c-owner{width:30mm}
+.theme-startup .m-table .c-due{width:27mm}
+.theme-startup .m-table .c-vote{width:33mm}
+.theme-startup .m-table .m-ref{margin:0}
+.theme-startup .m-table .c-text{font-weight:500}
+.theme-startup .m-tally{display:block;font-family:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,monospace;font-size:7.5pt;color:#5b636e;margin-top:.6mm}
+.theme-startup .m-close{margin-top:9mm}
+.theme-startup .m-closed{font-family:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,monospace;font-size:8pt;color:#5b636e;margin-bottom:2.4mm}
+.theme-startup .m-next{display:flex;flex-wrap:wrap;align-items:baseline;gap:1mm 5mm;background:#d3f53c;border:1.5px solid #0d1117;padding:3mm 4mm;margin-bottom:6mm}
+.theme-startup .m-next .m-k{font-family:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,monospace;font-size:7pt;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.theme-startup .m-next .m-v{font-weight:600}
+.theme-startup .m-sign-h{font-family:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,monospace;font-size:7pt;letter-spacing:.1em;text-transform:uppercase;color:#5b636e}
+.theme-startup .m-sigs{display:flex;gap:10mm;margin-top:2mm}
+.theme-startup .m-sig{flex:1;display:flex;flex-direction:column}
+.theme-startup .m-sigline{height:15mm;border-bottom:1.5px solid #0d1117}
+.theme-startup .m-signame{margin-top:1.6mm;font-weight:700;font-size:10.5pt;min-height:1.4em}
+.theme-startup .m-sigrole{font-family:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,monospace;font-size:7pt;letter-spacing:.08em;text-transform:uppercase;color:#5b636e}
+.theme-startup .m-datebox{margin-top:4mm;font-family:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,monospace;font-size:6.8pt;letter-spacing:.08em;text-transform:uppercase;color:#5b636e}
+.theme-startup .m-datebox i{font-style:normal}
+.theme-startup .m-datebox .m-sigline{height:7mm;border-bottom:1px solid #5b636e}
+
+</style>
+</head>
+<body>
+<article class="doc theme-startup" lang="en" dir="ltr" style="--w:210mm;--h:297mm;--pad:18mm 20mm 20mm">
+<header class="m-head">
+
+<p class="m-org" dir="auto">Lowfield Allotment Society</p>
+<h1 class="m-title"><span class="m-word">Minutes</span><span class="m-meeting" dir="auto">Annual general meeting</span></h1>
+
+<dl class="m-meta"><div><dt>Date</dt><dd>Saturday, 7 November 2026</dd></div><div><dt>Time</dt><dd><bdi dir="ltr">10:30–12:05</bdi></dd></div><div><dt>Venue</dt><dd><span dir="auto">The Lowfield Pavilion</span></dd></div><div><dt>Chair</dt><dd><span dir="auto">Beatrice Hallam</span></dd></div><div><dt>Secretary</dt><dd><span dir="auto">Colm Gallagher</span></dd></div></dl>
+</header>
+<section class="m-people">
+<div class="m-list m-present"><h2>Present <span class="m-count">14</span></h2><ul><li><span class="m-pn" dir="auto">Beatrice Hallam</span><span class="m-pr" dir="auto">Chair</span></li><li><span class="m-pn" dir="auto">Colm Gallagher</span><span class="m-pr" dir="auto">Secretary</span></li><li><span class="m-pn" dir="auto">Fatima Rahman</span><span class="m-pr" dir="auto">Treasurer</span></li><li><span class="m-pn" dir="auto">Walter Dunn</span><span class="m-pr" dir="auto">Site manager</span></li><li><span class="m-pn" dir="auto">Ottilie Brandt</span></li><li><span class="m-pn" dir="auto">Yusuf Demir</span></li><li><span class="m-pn" dir="auto">Marguerite Boyle</span></li><li><span class="m-pn" dir="auto">Stanisław Nowak</span></li><li><span class="m-pn" dir="auto">Ruth Abara</span></li><li><span class="m-pn" dir="auto">Pedro Salgado</span></li><li><span class="m-pn" dir="auto">Hannah Ibsen</span></li><li><span class="m-pn" dir="auto">Kwame Asante</span></li><li><span class="m-pn" dir="auto">Doreen Pike</span></li><li><span class="m-pn" dir="auto">Li Mei Tan</span></li></ul></div><div class="m-list m-apol"><h2>Apologies <span class="m-count">3</span></h2><ul><li><span class="m-pn" dir="auto">Arthur Penhale</span></li><li><span class="m-pn" dir="auto">Nuala Rooney</span></li><li><span class="m-pn" dir="auto">Idris Cole</span></li></ul></div>
+<p class="m-quorum"><span class="m-k">Quorum</span> <bdi>10</bdi> · met (<bdi>14</bdi> present)</p>
+</section>
+<div class="m-items">
+<section class="m-item" id="item-1">
+<h2 class="m-item-h"><span class="m-no">01</span><span class="m-item-t" dir="auto">Welcome, apologies and quorum</span></h2>
+<div class="m-body"><div class="m-disc"><p dir="auto">Beatrice welcomed fourteen members. Three members sent apologies. The society&#39;s rules need ten members for a quorum, so the meeting could proceed.</p></div></div>
+</section>
+<section class="m-item" id="item-2">
+<h2 class="m-item-h"><span class="m-no">02</span><span class="m-item-t" dir="auto">Minutes of the last AGM</span></h2>
+<div class="m-body"><div class="m-disc"><p dir="auto">The minutes of the AGM of 8 November 2025 were circulated with the notice of this meeting.</p></div>
+<div class="m-motion m-r-carried">
+<p class="m-motion-t"><span class="m-tag">Motion</span><span class="m-motion-x" dir="auto">That the minutes of the AGM of 8 November 2025 are a true record.</span></p>
+<p class="m-motion-by"><span class="m-by"><i>Proposed by</i> <b dir="auto">Doreen Pike</b></span><span class="m-by"><i>Seconded by</i> <b dir="auto">Pedro Salgado</b></span></p>
+<div class="m-vote"><span class="m-result">Carried</span><span class="m-n m-for"><i>For</i><b>13</b></span><span class="m-n m-against"><i>Against</i><b>0</b></span><span class="m-n m-abstain"><i>Abstained</i><b>1</b></span><span class="m-ref">D1</span><span class="m-bar" aria-hidden="true"><i class="f" style="flex:13"></i><i class="x" style="flex:1"></i><i class="a" style="flex:0"></i></span></div>
+</div></div>
+</section>
+<section class="m-item" id="item-3">
+<h2 class="m-item-h"><span class="m-no">03</span><span class="m-item-t" dir="auto">Chair&#39;s report</span></h2>
+<div class="m-body"><div class="m-disc"><p dir="auto">Beatrice thanked the members for a good growing year. Highlights:</p>
+<ul><li dir="auto">the new water tank by plots 20 to 30 is in use</li><li dir="auto">the waiting list is now down to six names</li><li dir="auto">the site passed the council&#39;s annual inspection with two small notes</li></ul>
+<p dir="auto">She thanked Walter for his work on the paths and the gate repair.</p></div></div>
+</section>
+<section class="m-item" id="item-4">
+<h2 class="m-item-h"><span class="m-no">04</span><span class="m-item-t" dir="auto">Treasurer&#39;s report and accounts</span></h2>
+<div class="m-body"><div class="m-disc"><p dir="auto">Fatima presented the accounts for the year to 30 September. Income covered costs, with a small surplus held for the water tank loan. The accounts had been checked by an independent member, Hannah Ibsen, who found them correct.</p></div>
+<div class="m-motion m-r-carried">
+<p class="m-motion-t"><span class="m-tag">Motion</span><span class="m-motion-x" dir="auto">That the accounts for the year to 30 September 2026 are adopted.</span></p>
+<p class="m-motion-by"><span class="m-by"><i>Proposed by</i> <b dir="auto">Fatima Rahman</b></span><span class="m-by"><i>Seconded by</i> <b dir="auto">Hannah Ibsen</b></span></p>
+<div class="m-vote"><span class="m-result">Carried</span><span class="m-n m-for"><i>For</i><b>14</b></span><span class="m-n m-against"><i>Against</i><b>0</b></span><span class="m-n m-abstain"><i>Abstained</i><b>0</b></span><span class="m-ref">D2</span><span class="m-bar" aria-hidden="true"><i class="f" style="flex:14"></i><i class="x" style="flex:0"></i><i class="a" style="flex:0"></i></span></div>
+</div></div>
+</section>
+<section class="m-item" id="item-5">
+<h2 class="m-item-h"><span class="m-no">05</span><span class="m-item-t" dir="auto">Plot rent for 2027</span></h2>
+<div class="m-body"><div class="m-disc"><p dir="auto">The committee proposed to raise the annual rent for a full plot from £42 to £45, because the water bill rose. Half plots rise in proportion. Marguerite asked whether members on low incomes could pay in two parts. Fatima said the committee already allows that and will say so in the letter.</p></div>
+<div class="m-motion m-r-carried">
+<p class="m-motion-t"><span class="m-tag">Motion</span><span class="m-motion-x" dir="auto">That the annual rent for a full plot is £45 from 1 January 2027, with half plots in proportion.</span></p>
+<p class="m-motion-by"><span class="m-by"><i>Proposed by</i> <b dir="auto">Walter Dunn</b></span><span class="m-by"><i>Seconded by</i> <b dir="auto">Ruth Abara</b></span></p>
+<div class="m-vote"><span class="m-result">Carried</span><span class="m-n m-for"><i>For</i><b>11</b></span><span class="m-n m-against"><i>Against</i><b>2</b></span><span class="m-n m-abstain"><i>Abstained</i><b>1</b></span><span class="m-ref">D3</span><span class="m-bar" aria-hidden="true"><i class="f" style="flex:11"></i><i class="x" style="flex:1"></i><i class="a" style="flex:2"></i></span></div>
+</div>
+<ul class="m-acts"><li><span class="m-ref">A1</span><span class="m-tag">Action</span><span class="m-act-t" dir="auto">Send the rent letter and mention the two-part payment option</span><span class="m-act-who"><b class="m-owner" dir="auto">Fatima Rahman</b><span class="m-due">1 Dec 2026</span></span></li></ul></div>
+</section>
+<section class="m-item" id="item-6">
+<h2 class="m-item-h"><span class="m-no">06</span><span class="m-item-t" dir="auto">Election of officers</span></h2>
+<div class="m-body"><div class="m-disc"><p dir="auto">The chair, secretary and treasurer stood down as the rules require, and offered themselves for re-election. There were no other nominations.</p></div>
+<div class="m-motion m-r-carried">
+<p class="m-motion-t"><span class="m-tag">Motion</span><span class="m-motion-x" dir="auto">That Beatrice Hallam is elected as Chair for the next year.</span></p>
+<p class="m-motion-by"><span class="m-by"><i>Proposed by</i> <b dir="auto">Kwame Asante</b></span><span class="m-by"><i>Seconded by</i> <b dir="auto">Li Mei Tan</b></span></p>
+<div class="m-vote"><span class="m-result">Carried</span><span class="m-n m-for"><i>For</i><b>13</b></span><span class="m-n m-against"><i>Against</i><b>0</b></span><span class="m-n m-abstain"><i>Abstained</i><b>1</b></span><span class="m-ref">D4</span><span class="m-bar" aria-hidden="true"><i class="f" style="flex:13"></i><i class="x" style="flex:1"></i><i class="a" style="flex:0"></i></span></div>
+</div>
+<div class="m-motion m-r-carried">
+<p class="m-motion-t"><span class="m-tag">Motion</span><span class="m-motion-x" dir="auto">That Colm Gallagher is elected as Secretary for the next year.</span></p>
+<p class="m-motion-by"><span class="m-by"><i>Proposed by</i> <b dir="auto">Ottilie Brandt</b></span><span class="m-by"><i>Seconded by</i> <b dir="auto">Yusuf Demir</b></span></p>
+<div class="m-vote"><span class="m-result">Carried</span><span class="m-n m-for"><i>For</i><b>14</b></span><span class="m-n m-against"><i>Against</i><b>0</b></span><span class="m-n m-abstain"><i>Abstained</i><b>0</b></span><span class="m-ref">D5</span><span class="m-bar" aria-hidden="true"><i class="f" style="flex:14"></i><i class="x" style="flex:0"></i><i class="a" style="flex:0"></i></span></div>
+</div>
+<div class="m-motion m-r-carried">
+<p class="m-motion-t"><span class="m-tag">Motion</span><span class="m-motion-x" dir="auto">That Fatima Rahman is elected as Treasurer for the next year.</span></p>
+<p class="m-motion-by"><span class="m-by"><i>Proposed by</i> <b dir="auto">Stanisław Nowak</b></span><span class="m-by"><i>Seconded by</i> <b dir="auto">Ruth Abara</b></span></p>
+<div class="m-vote"><span class="m-result">Carried</span><span class="m-n m-for"><i>For</i><b>14</b></span><span class="m-n m-against"><i>Against</i><b>0</b></span><span class="m-n m-abstain"><i>Abstained</i><b>0</b></span><span class="m-ref">D6</span><span class="m-bar" aria-hidden="true"><i class="f" style="flex:14"></i><i class="x" style="flex:0"></i><i class="a" style="flex:0"></i></span></div>
+</div></div>
+</section>
+<section class="m-item" id="item-7">
+<h2 class="m-item-h"><span class="m-no">07</span><span class="m-item-t" dir="auto">Any other business</span></h2>
+<div class="m-body"><div class="m-disc"><p dir="auto">Pedro offered to run a seed swap in March. Members welcomed the idea. Walter reminded everyone to close the lower gate after dark.</p>
+<p dir="auto">The Chair closed the meeting at 12:05.</p></div>
+<ul class="m-acts"><li><span class="m-ref">A2</span><span class="m-tag">Action</span><span class="m-act-t" dir="auto">Book the pavilion for a seed swap in March</span><span class="m-act-who"><b class="m-owner" dir="auto">Pedro Salgado</b><span class="m-due">31 Jan 2027</span></span></li></ul></div>
+</section>
+</div>
+<section class="m-reg m-reg-dec"><h2>Decisions register</h2>
+<table class="m-table"><thead><tr><th class="c-ref">Ref</th><th class="c-item">Item</th><th class="c-text">Decision</th><th class="c-vote">Vote</th></tr></thead><tbody>
+<tr><td class="c-ref"><span class="m-ref">D1</span></td><td class="c-item">2</td><td class="c-text" dir="auto">That the minutes of the AGM of 8 November 2025 are a true record.</td><td class="c-vote"><span class="m-result">Carried</span> <span class="m-tally"><bdi dir="ltr">13 – 0 – 1</bdi></span></td></tr>
+<tr><td class="c-ref"><span class="m-ref">D2</span></td><td class="c-item">4</td><td class="c-text" dir="auto">That the accounts for the year to 30 September 2026 are adopted.</td><td class="c-vote"><span class="m-result">Carried</span> <span class="m-tally"><bdi dir="ltr">14 – 0 – 0</bdi></span></td></tr>
+<tr><td class="c-ref"><span class="m-ref">D3</span></td><td class="c-item">5</td><td class="c-text" dir="auto">That the annual rent for a full plot is £45 from 1 January 2027, with half plots in proportion.</td><td class="c-vote"><span class="m-result">Carried</span> <span class="m-tally"><bdi dir="ltr">11 – 2 – 1</bdi></span></td></tr>
+<tr><td class="c-ref"><span class="m-ref">D4</span></td><td class="c-item">6</td><td class="c-text" dir="auto">That Beatrice Hallam is elected as Chair for the next year.</td><td class="c-vote"><span class="m-result">Carried</span> <span class="m-tally"><bdi dir="ltr">13 – 0 – 1</bdi></span></td></tr>
+<tr><td class="c-ref"><span class="m-ref">D5</span></td><td class="c-item">6</td><td class="c-text" dir="auto">That Colm Gallagher is elected as Secretary for the next year.</td><td class="c-vote"><span class="m-result">Carried</span> <span class="m-tally"><bdi dir="ltr">14 – 0 – 0</bdi></span></td></tr>
+<tr><td class="c-ref"><span class="m-ref">D6</span></td><td class="c-item">6</td><td class="c-text" dir="auto">That Fatima Rahman is elected as Treasurer for the next year.</td><td class="c-vote"><span class="m-result">Carried</span> <span class="m-tally"><bdi dir="ltr">14 – 0 – 0</bdi></span></td></tr>
+</tbody></table></section>
+<section class="m-reg m-reg-act"><h2>Action points</h2>
+<table class="m-table"><thead><tr><th class="c-ref">Ref</th><th class="c-text">Action</th><th class="c-owner">Owner</th><th class="c-due">Due</th><th class="c-item">Item</th></tr></thead><tbody>
+<tr><td class="c-ref"><span class="m-ref">A1</span></td><td class="c-text" dir="auto">Send the rent letter and mention the two-part payment option</td><td class="c-owner"><b class="m-owner" dir="auto">Fatima Rahman</b></td><td class="c-due"><span class="m-due">1 Dec 2026</span></td><td class="c-item">5</td></tr>
+<tr><td class="c-ref"><span class="m-ref">A2</span></td><td class="c-text" dir="auto">Book the pavilion for a seed swap in March</td><td class="c-owner"><b class="m-owner" dir="auto">Pedro Salgado</b></td><td class="c-due"><span class="m-due">31 Jan 2027</span></td><td class="c-item">7</td></tr>
+</tbody></table></section>
+<section class="m-close">
+<p class="m-closed">The meeting closed at <bdi dir="ltr">12:05</bdi>.</p><p class="m-next"><span class="m-k">Next meeting</span><span class="m-v">Saturday, 6 November 2027<span class="m-dot"> · </span><bdi dir="ltr">10:30</bdi><span class="m-dot"> · </span><span dir="auto">The Lowfield Pavilion</span></span></p>
+<div class="m-sign"><p class="m-sign-h">Signed as a true record</p><div class="m-sigs"><div class="m-sig"><span class="m-sigline"></span><b class="m-signame" dir="auto">Beatrice Hallam</b><span class="m-sigrole">Chair</span><span class="m-datebox"><i>Date signed</i><span class="m-sigline"></span></span></div><div class="m-sig"><span class="m-sigline"></span><b class="m-signame" dir="auto">Colm Gallagher</b><span class="m-sigrole">Secretary</span><span class="m-datebox"><i>Date signed</i><span class="m-sigline"></span></span></div></div></div>
+</section>
+</article>
+<script>(function(){var d=document.documentElement;function ok(){d.setAttribute('data-fit','ok');}if(document.fonts&&document.fonts.ready)document.fonts.ready.then(ok,ok);else ok();addEventListener('load',function(){if(document.fonts)document.fonts.ready.then(ok,ok);});})();</script>
+</body>
+</html>

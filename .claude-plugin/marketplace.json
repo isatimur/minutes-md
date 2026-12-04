@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "minutes-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Turn rough meeting notes into clean, signed-off minutes. Install via /plugin marketplace add isatimur/minutes-md or npx skills add isatimur/minutes-md.",
+  "plugins": [
+    {
+      "name": "minutes-md",
+      "source": "./",
+      "description": "minutes-md skill: rough notes → YAML → validate → theme previews → print-ready minutes, plus the action list as CSV.",
+      "homepage": "https://isatimur.github.io/minutes-md/",
+      "license": "MIT",
+      "keywords": ["meeting-minutes", "markdown", "documents", "agent-skill"]
+    }
+  ]
+}

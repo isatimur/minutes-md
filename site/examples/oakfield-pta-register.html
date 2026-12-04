@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minutes · Autumn term meeting</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&amp;family=Noto+Sans+Arabic:wght@400..700&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:18mm 20mm 20mm}
+@page{@bottom-left{content:"Oakfield Primary Parent Teacher Association · Autumn term meeting";font:400 6.8pt "IBM Plex Mono",monospace;color:#6b6b66;text-transform:uppercase;letter-spacing:.06em}@bottom-right{content:"Page " counter(page) " / " counter(pages);font:600 7pt "IBM Plex Mono",monospace;color:#111111}}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#e4e3df;padding:36px 12px 20px;min-height:100vh}
+.doc{position:relative;width:var(--w);max-width:100%;margin:0 auto 36px;background:#fff;padding:var(--pad);font-size:10pt;
+  box-shadow:0 1px 2px rgba(0,0,0,.08),0 18px 44px rgba(0,0,0,.16);overflow-wrap:anywhere;hyphens:manual}
+.doc ul,.doc ol{list-style:none}
+.doc table{width:100%;border-collapse:collapse}
+.doc th{text-align:start;font-weight:inherit}
+.doc dl,.doc dd{margin:0}
+.doc h1,.doc h2{font-size:inherit;font-weight:inherit}
+.m-meta{display:flex;flex-wrap:wrap}
+.m-people{display:flex;flex-wrap:wrap}
+.m-motion,.m-sig,.m-close,.m-table tr,.m-decs li,.m-acts li,.m-meta>div,.m-list li{break-inside:avoid}
+.doc[dir=rtl] *{letter-spacing:0!important;text-transform:none!important;font-style:normal!important;font-variant:normal!important}
+.m-missing{color:#b3261e}
+.m-ref,.m-owner,.m-due,.m-tag{white-space:nowrap}
+.m-item>.m-item-h,.m-reg>h2,.m-people h2{break-after:avoid}
+.m-disc p,.m-disc li{orphans:3;widows:3}
+.m-disc ul li{position:relative;padding-inline-start:1.3em}
+.m-disc ul li::before{content:"";position:absolute;inset-inline-start:.2em;top:.62em;width:.34em;height:.34em;border-radius:50%;background:currentColor;opacity:.7}
+.m-disc p+p,.m-disc p+ul,.m-disc ul+p{margin-top:.55em}
+.m-bar{display:flex;overflow:hidden}
+.m-bar i{display:block;min-width:0}
+.m-sigline{display:block}
+.preview{display:flex;flex-direction:column;align-items:center;gap:14px;flex:none}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+.previews{display:flex;flex-wrap:wrap;gap:36px;justify-content:center;align-items:flex-start}
+.pv{overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.08),0 14px 36px rgba(0,0,0,.14);background:#fff}
+.pv .doc{zoom:var(--zoom);margin:0;box-shadow:none;width:var(--w);height:var(--h);overflow:hidden;max-width:none}
+@media (max-width:820px){.doc{padding:7vw}}
+@media print{
+  html,body{background:none}
+  body{padding:0;min-height:0}
+  .doc{width:auto;max-width:none;margin:0;padding:0;box-shadow:none;overflow:visible}
+}
+
+.theme-register{font-family:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,Consolas,"Noto Sans Arabic",monospace;font-size:8.6pt;line-height:1.55;color:#111111;counter-reset:item}
+.theme-register .m-head{position:relative;border:1.5px solid #111111;margin-bottom:5mm}
+.theme-register .m-org{background:#111111;color:#fff;font-size:7.2pt;font-weight:500;letter-spacing:.16em;text-transform:uppercase;padding:1.7mm 4mm}
+.theme-register .m-title{display:block;padding:5mm 4mm 4.6mm}
+.theme-register .m-word{display:block;font-size:7.4pt;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:#6b6b66;margin-bottom:1.4mm}
+.theme-register .m-meeting{display:block;font-size:17pt;font-weight:600;line-height:1.14;letter-spacing:-.025em;max-width:118mm}
+.theme-register .m-status{position:absolute;inset-inline-end:5mm;top:13mm;border:1.5px solid #b3261e;color:#b3261e;padding:1mm 3mm;font-size:7.6pt;font-weight:600;letter-spacing:.16em;text-transform:uppercase;transform:rotate(-5deg);background:#fff}
+.theme-register .m-status-approved{border-color:#111111;color:#111111}
+.theme-register .m-meta{display:grid;grid-template-columns:repeat(3,1fr);border-top:1.5px solid #111111}
+.theme-register .m-meta div{padding:1.8mm 4mm 2mm;border-inline-end:1px solid #111111;border-bottom:1px solid #111111;margin-bottom:-1px}
+.theme-register .m-meta div:nth-child(3n){border-inline-end:0}
+.theme-register .m-meta dt{font-size:6.2pt;letter-spacing:.14em;text-transform:uppercase;color:#6b6b66}
+.theme-register .m-meta dd{font-size:8.6pt;font-weight:500;margin-top:.4mm}
+.theme-register .m-people{border:1px solid #111111;margin-bottom:2mm}
+.theme-register .m-list{flex:1 1 50%;min-width:0}
+.theme-register .m-present{flex:1 1 100%}
+.theme-register .m-list h2{background:#ecece8;border-bottom:1px solid #111111;padding:1.1mm 4mm;font-size:6.6pt;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+.theme-register .m-apol,.theme-register .m-also{border-top:1px solid #111111}
+.theme-register .m-apol{border-inline-end:1px solid #111111}
+.theme-register .m-count{color:#6b6b66;font-weight:400;margin-inline-start:2mm}
+.theme-register .m-list ul{columns:2;column-gap:0}
+.theme-register .m-present li{border-inline-end:1px solid #ecece8}
+.theme-register .m-list li{display:flex;justify-content:space-between;gap:3mm;padding:.8mm 4mm;border-bottom:1px dotted #b5b5ae;break-inside:avoid}
+.theme-register .m-apol ul,.theme-register .m-also ul{columns:1}
+.theme-register .m-pr{color:#6b6b66;font-size:7.4pt;text-align:end}
+.theme-register .m-quorum{flex:1 1 100%;border-top:1px solid #111111;padding:1.4mm 4mm;font-size:7.4pt;color:#6b6b66}
+.theme-register .m-quorum .m-k{text-transform:uppercase;letter-spacing:.14em;color:#111111;font-weight:600}
+.theme-register .m-items{counter-reset:item}
+.theme-register .m-item{counter-increment:item;margin-top:6mm}
+.theme-register .m-item-h{display:flex;align-items:baseline;gap:3mm;background:#111111;color:#fff;padding:1.7mm 4mm;font-weight:600;text-transform:uppercase;letter-spacing:.07em;font-size:8.4pt}
+.theme-register .m-no::after{content:"."}
+.theme-register .m-body{counter-reset:para;padding-inline-start:14mm;padding-top:2mm}
+.theme-register .m-disc,.theme-register .m-motion,.theme-register .m-decs,.theme-register .m-acts{margin-top:2mm}
+.theme-register .m-disc{margin-top:0}
+.theme-register .m-disc p,.theme-register .m-disc li,.theme-register .m-motion,.theme-register .m-decs li,.theme-register .m-acts li{position:relative;counter-increment:para}
+.theme-register .m-disc p::before,.theme-register .m-disc li::before,.theme-register .m-motion::before,.theme-register .m-decs li::before,.theme-register .m-acts li::before{content:counter(item) "." counter(para);position:absolute;inset-inline-start:-14mm;top:0;width:11.5mm;color:#6b6b66;font-size:7.6pt;font-weight:500;background:none;border-radius:0;opacity:1;height:auto}
+.theme-register .m-disc ul li{padding-inline-start:0}
+.theme-register .m-disc p+p,.theme-register .m-disc p+ul,.theme-register .m-disc ul+p{margin-top:1.6mm}
+.theme-register .m-disc li+li{margin-top:1.6mm}
+.theme-register .m-motion{border:1px solid #111111;margin-top:2.4mm;margin-bottom:1mm}
+.theme-register .m-motion::before{top:1.6mm}
+.theme-register .m-motion-t{padding:1.8mm 3mm .6mm}
+.theme-register .m-tag{font-size:6.4pt;font-weight:600;letter-spacing:.16em;text-transform:uppercase;background:#ecece8;border:1px solid #111111;padding:.2mm 1.6mm;margin-inline-end:2.4mm}
+.theme-register .m-motion-x{font-weight:500}
+.theme-register .m-motion-by{padding:0 3mm;font-size:7.6pt;color:#6b6b66}
+.theme-register .m-by{margin-inline-end:5mm}
+.theme-register .m-by i{font-style:normal}
+.theme-register .m-by b{color:#111111;font-weight:500}
+.theme-register .m-vote{display:flex;flex-wrap:wrap;align-items:stretch;margin-top:1.8mm;border-top:1px solid #111111}
+.theme-register .m-vote>span{padding:1.1mm 3mm;border-inline-end:1px solid #111111}
+.theme-register .m-vote>.m-bar{border:0;padding:0}
+.theme-register .m-result{font-weight:600;text-transform:uppercase;letter-spacing:.1em;font-size:7.4pt;background:#111111;color:#fff}
+.theme-register .m-r-lost .m-result{background:#b3261e}
+.theme-register .m-r-tied .m-result,.theme-register .m-r-deferred .m-result,.theme-register .m-r-withdrawn .m-result{background:#6b6b66}
+.theme-register .m-n{display:inline-flex;gap:2mm;align-items:baseline}
+.theme-register .m-n i{font-style:normal;font-size:6.8pt;text-transform:uppercase;letter-spacing:.1em;color:#6b6b66}
+.theme-register .m-n b{font-weight:600}
+.theme-register .m-ref{font-weight:600;letter-spacing:.04em}
+.theme-register .m-vote .m-ref{margin-inline-start:auto;border-inline-end:0;border-inline-start:1px solid #111111;background:#ecece8}
+.theme-register .m-bar{flex:1 1 100%;height:1.8mm;border-top:1px solid #111111;order:10;display:flex}
+.theme-register .m-bar .f{background:#111111}
+.theme-register .m-bar .x{background:repeating-linear-gradient(135deg,#6b6b66 0 .5mm,#fff .5mm 1mm)}
+.theme-register .m-bar .a{background:#b3261e}
+.theme-register .m-decs li{display:flex;align-items:baseline;gap:3mm;border:1.5px solid #111111;border-inline-start:5px solid #111111;padding:1.8mm 3mm;margin-top:2mm}
+.theme-register .m-decs li::before{top:1.9mm}
+.theme-register .m-decs .m-ref{order:9;margin-inline-start:auto}
+.theme-register .m-dec-t{font-weight:600;flex:1}
+.theme-register .m-acts li{display:flex;flex-wrap:wrap;align-items:baseline;gap:.6mm 3mm;border-top:1px dashed #6b6b66;padding:1.8mm 0 0;margin-top:2mm}
+.theme-register .m-acts li::before{top:1.9mm}
+.theme-register .m-acts .m-ref{order:3;margin-inline-start:auto}
+.theme-register .m-act-t{flex:1 1 60%}
+.theme-register .m-act-who{order:4;flex-basis:100%;font-size:7.6pt;color:#6b6b66}
+.theme-register .m-owner{color:#111111;font-weight:600;margin-inline-end:3mm}
+.theme-register .m-act-who .m-due::before{content:"DUE ";letter-spacing:.1em;font-size:6.6pt}
+.theme-register .m-missing{color:#b3261e;font-weight:600}
+.theme-register .m-reg{margin-top:8mm}
+.theme-register .m-reg h2{display:flex;gap:3mm;background:#111111;color:#fff;padding:1.7mm 4mm;font-weight:600;text-transform:uppercase;letter-spacing:.14em;font-size:8pt}
+.theme-register .m-reg h2::before{content:"§"}
+.theme-register .m-table{font-size:8pt;border:1px solid #111111}
+.theme-register .m-table th{background:#ecece8;font-size:6.4pt;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:1.3mm 2.4mm;border:1px solid #111111}
+.theme-register .m-table td{padding:1.7mm 2.4mm;vertical-align:top;border:1px solid #111111}
+.theme-register .m-table .c-ref{width:12mm}
+.theme-register .m-table .c-item{width:15mm;text-align:center}
+.theme-register .m-table .c-owner{width:30mm}
+.theme-register .m-table .c-due{width:27mm}
+.theme-register .m-table .c-vote{width:31mm}
+.theme-register .m-table .m-result{display:inline-block;padding:.3mm 1.6mm}
+.theme-register .m-tally{display:block;font-size:7.2pt;color:#6b6b66;margin-top:.6mm}
+.theme-register .m-close{margin-top:8mm;border:1.5px solid #111111}
+.theme-register .m-closed,.theme-register .m-next{padding:2mm 4mm;border-bottom:1px solid #111111;font-size:8pt}
+.theme-register .m-next .m-k{text-transform:uppercase;letter-spacing:.14em;font-weight:600;font-size:7pt;margin-inline-end:4mm}
+.theme-register .m-sign{padding:3mm 4mm 4mm}
+.theme-register .m-sign-h{font-size:6.8pt;letter-spacing:.16em;text-transform:uppercase;color:#6b6b66}
+.theme-register .m-sigs{display:flex;gap:12mm;margin-top:2mm}
+.theme-register .m-sig{flex:1;display:flex;flex-direction:column}
+.theme-register .m-sigline{height:14mm;border-bottom:1px solid #111111}
+.theme-register .m-signame{margin-top:1.4mm;font-weight:600;min-height:1.4em}
+.theme-register .m-sigrole{font-size:6.8pt;letter-spacing:.14em;text-transform:uppercase;color:#6b6b66}
+.theme-register .m-datebox{margin-top:3.6mm;font-size:6.6pt;letter-spacing:.12em;text-transform:uppercase;color:#6b6b66}
+.theme-register .m-datebox i{font-style:normal}
+.theme-register .m-datebox .m-sigline{height:6mm}
+
+</style>
+</head>
+<body>
+<article class="doc theme-register" lang="en" dir="ltr" style="--w:210mm;--h:297mm;--pad:18mm 20mm 20mm">
+<header class="m-head">
+
+<p class="m-org" dir="auto">Oakfield Primary Parent Teacher Association</p>
+<h1 class="m-title"><span class="m-word">Minutes</span><span class="m-meeting" dir="auto">Autumn term meeting</span></h1>
+
+<dl class="m-meta"><div><dt>Date</dt><dd>Wednesday, 14 October 2026</dd></div><div><dt>Time</dt><dd><bdi dir="ltr">18:00–19:20</bdi></dd></div><div><dt>Venue</dt><dd><span dir="auto">Oakfield Primary School, Year 4 classroom</span></dd></div><div><dt>Chair</dt><dd><span dir="auto">Zoë Marchetti</span></dd></div><div><dt>Secretary</dt><dd><span dir="auto">Rajan Patel</span></dd></div></dl>
+</header>
+<section class="m-people">
+<div class="m-list m-present"><h2>Present <span class="m-count">7</span></h2><ul><li><span class="m-pn" dir="auto">Zoë Marchetti</span><span class="m-pr" dir="auto">Chair</span></li><li><span class="m-pn" dir="auto">Rajan Patel</span><span class="m-pr" dir="auto">Secretary</span></li><li><span class="m-pn" dir="auto">Nkechi Eze</span><span class="m-pr" dir="auto">Treasurer</span></li><li><span class="m-pn" dir="auto">Ingrid Solberg</span><span class="m-pr" dir="auto">Fundraising</span></li><li><span class="m-pn" dir="auto">Mateo Ortega</span><span class="m-pr" dir="auto">Parent governor</span></li><li><span class="m-pn" dir="auto">Sana Qureshi</span><span class="m-pr" dir="auto">Class rep, Year 2</span></li><li><span class="m-pn" dir="auto">Bernard Fox</span><span class="m-pr" dir="auto">Class rep, Year 5</span></li></ul></div><div class="m-list m-apol"><h2>Apologies <span class="m-count">2</span></h2><ul><li><span class="m-pn" dir="auto">Dominika Wójcik</span></li><li><span class="m-pn" dir="auto">Chidi Obi</span></li></ul></div><div class="m-list m-also"><h2>Also present <span class="m-count">1</span></h2><ul><li><span class="m-pn" dir="auto">Ms Henley</span><span class="m-pr" dir="auto">Head teacher</span></li></ul></div>
+<p class="m-quorum"><span class="m-k">Quorum</span> <bdi>4</bdi> · met (<bdi>7</bdi> present)</p>
+</section>
+<div class="m-items">
+<section class="m-item" id="item-1">
+<h2 class="m-item-h"><span class="m-no">1</span><span class="m-item-t" dir="auto">Welcome and apologies</span></h2>
+<div class="m-body"><div class="m-disc"><p dir="auto">Zoë welcomed everyone, and in particular two new class representatives. Apologies came from Dominika Wójcik and Chidi Obi.</p></div></div>
+</section>
+<section class="m-item" id="item-2">
+<h2 class="m-item-h"><span class="m-no">2</span><span class="m-item-t" dir="auto">Minutes of the summer meeting</span></h2>
+<div class="m-body"><div class="m-disc"><p dir="auto">No corrections were raised.</p></div>
+<div class="m-motion m-r-carried">
+<p class="m-motion-t"><span class="m-tag">Motion</span><span class="m-motion-x" dir="auto">That the minutes of the summer meeting are a true record.</span></p>
+<p class="m-motion-by"><span class="m-by"><i>Proposed by</i> <b dir="auto">Sana Qureshi</b></span><span class="m-by"><i>Seconded by</i> <b dir="auto">Mateo Ortega</b></span></p>
+<div class="m-vote"><span class="m-result">Carried</span><span class="m-n m-for"><i>For</i><b>7</b></span><span class="m-n m-against"><i>Against</i><b>0</b></span><span class="m-n m-abstain"><i>Abstained</i><b>0</b></span><span class="m-ref">D1</span><span class="m-bar" aria-hidden="true"><i class="f" style="flex:7"></i><i class="x" style="flex:0"></i><i class="a" style="flex:0"></i></span></div>
+</div></div>
+</section>
+<section class="m-item" id="item-3">
+<h2 class="m-item-h"><span class="m-no">3</span><span class="m-item-t" dir="auto">Head teacher&#39;s update</span></h2>
+<div class="m-body"><div class="m-disc"><p dir="auto">Ms Henley thanked the PTA for the new reading corner in Year 1. The school would like help with three things this term:</p>
+<ul><li dir="auto">volunteers to hear readers on Tuesday mornings</li><li dir="auto">spare winter coats for the lost property rail</li><li dir="auto">a short stall at the open evening in November</li></ul>
+<p dir="auto">The school roof repair is finished and the Year 3 classroom is open again.</p></div>
+<ul class="m-acts"><li><span class="m-ref">A1</span><span class="m-tag">Action</span><span class="m-act-t" dir="auto">Ask each class rep to find two reading volunteers</span><span class="m-act-who"><b class="m-owner" dir="auto">Sana Qureshi</b><span class="m-due">28 Oct 2026</span></span></li></ul></div>
+</section>
+<section class="m-item" id="item-4">
+<h2 class="m-item-h"><span class="m-no">4</span><span class="m-item-t" dir="auto">Treasurer&#39;s report</span></h2>
+<div class="m-body"><div class="m-disc"><p dir="auto">Nkechi reported that the summer fair raised enough to pay for the reading corner with money left over. The account is in good order and all receipts are filed.</p></div></div>
+</section>
+<section class="m-item" id="item-5">
+<h2 class="m-item-h"><span class="m-no">5</span><span class="m-item-t" dir="auto">Christmas fair</span></h2>
+<div class="m-body"><div class="m-disc"><p dir="auto">The fair is planned for Saturday 5 December in the school hall. Ingrid shared a rough plan: a cake stall, a raffle, a grotto run by the Year 6 helpers, and a craft table.</p>
+<p dir="auto">Bernard asked whether the raffle needs a licence. Rajan said a small raffle at a school event does not, as long as all tickets are sold at the event, and promised to check the council&#39;s note and confirm by email.</p></div>
+<div class="m-motion m-r-carried">
+<p class="m-motion-t"><span class="m-tag">Motion</span><span class="m-motion-x" dir="auto">That the PTA sets a budget of £400 for the Christmas fair.</span></p>
+<p class="m-motion-by"><span class="m-by"><i>Proposed by</i> <b dir="auto">Ingrid Solberg</b></span><span class="m-by"><i>Seconded by</i> <b dir="auto">Nkechi Eze</b></span></p>
+<div class="m-vote"><span class="m-result">Carried</span><span class="m-n m-for"><i>For</i><b>6</b></span><span class="m-n m-against"><i>Against</i><b>0</b></span><span class="m-n m-abstain"><i>Abstained</i><b>1</b></span><span class="m-ref">D2</span><span class="m-bar" aria-hidden="true"><i class="f" style="flex:6"></i><i class="x" style="flex:1"></i><i class="a" style="flex:0"></i></span></div>
+</div>
+<ul class="m-decs"><li><span class="m-ref">D3</span><span class="m-tag">Decision</span><span class="m-dec-t" dir="auto">The fair runs on Saturday 5 December from 10:00 to 13:00.</span></li></ul>
+<ul class="m-acts"><li><span class="m-ref">A2</span><span class="m-tag">Action</span><span class="m-act-t" dir="auto">Confirm the raffle rules with the council and tell the committee</span><span class="m-act-who"><b class="m-owner" dir="auto">Rajan Patel</b><span class="m-due">21 Oct 2026</span></span></li><li><span class="m-ref">A3</span><span class="m-tag">Action</span><span class="m-act-t" dir="auto">Book the school hall and the tables for 5 December</span><span class="m-act-who"><b class="m-owner" dir="auto">Zoë Marchetti</b><span class="m-due">23 Oct 2026</span></span></li><li><span class="m-ref">A4</span><span class="m-tag">Action</span><span class="m-act-t" dir="auto">Collect raffle prizes from local shops</span><span class="m-act-who"><b class="m-owner" dir="auto">Ingrid Solberg</b><span class="m-due">20 Nov 2026</span></span></li></ul></div>
+</section>
+<section class="m-item" id="item-6">
+<h2 class="m-item-h"><span class="m-no">6</span><span class="m-item-t" dir="auto">Any other business</span></h2>
+<div class="m-body"><div class="m-disc"><p dir="auto">Mateo asked that the PTA email list gets a clear unsubscribe line. Rajan agreed to add one to the next message.</p>
+<p dir="auto">The meeting closed at 19:20.</p></div></div>
+</section>
+</div>
+<section class="m-reg m-reg-dec"><h2>Decisions register</h2>
+<table class="m-table"><thead><tr><th class="c-ref">Ref</th><th class="c-item">Item</th><th class="c-text">Decision</th><th class="c-vote">Vote</th></tr></thead><tbody>
+<tr><td class="c-ref"><span class="m-ref">D1</span></td><td class="c-item">2</td><td class="c-text" dir="auto">That the minutes of the summer meeting are a true record.</td><td class="c-vote"><span class="m-result">Carried</span> <span class="m-tally"><bdi dir="ltr">7 – 0 – 0</bdi></span></td></tr>
+<tr><td class="c-ref"><span class="m-ref">D2</span></td><td class="c-item">5</td><td class="c-text" dir="auto">That the PTA sets a budget of £400 for the Christmas fair.</td><td class="c-vote"><span class="m-result">Carried</span> <span class="m-tally"><bdi dir="ltr">6 – 0 – 1</bdi></span></td></tr>
+<tr><td class="c-ref"><span class="m-ref">D3</span></td><td class="c-item">5</td><td class="c-text" dir="auto">The fair runs on Saturday 5 December from 10:00 to 13:00.</td><td class="c-vote"><span class="m-result">Agreed</span></td></tr>
+</tbody></table></section>
+<section class="m-reg m-reg-act"><h2>Action points</h2>
+<table class="m-table"><thead><tr><th class="c-ref">Ref</th><th class="c-text">Action</th><th class="c-owner">Owner</th><th class="c-due">Due</th><th class="c-item">Item</th></tr></thead><tbody>
+<tr><td class="c-ref"><span class="m-ref">A1</span></td><td class="c-text" dir="auto">Ask each class rep to find two reading volunteers</td><td class="c-owner"><b class="m-owner" dir="auto">Sana Qureshi</b></td><td class="c-due"><span class="m-due">28 Oct 2026</span></td><td class="c-item">3</td></tr>
+<tr><td class="c-ref"><span class="m-ref">A2</span></td><td class="c-text" dir="auto">Confirm the raffle rules with the council and tell the committee</td><td class="c-owner"><b class="m-owner" dir="auto">Rajan Patel</b></td><td class="c-due"><span class="m-due">21 Oct 2026</span></td><td class="c-item">5</td></tr>
+<tr><td class="c-ref"><span class="m-ref">A3</span></td><td class="c-text" dir="auto">Book the school hall and the tables for 5 December</td><td class="c-owner"><b class="m-owner" dir="auto">Zoë Marchetti</b></td><td class="c-due"><span class="m-due">23 Oct 2026</span></td><td class="c-item">5</td></tr>
+<tr><td class="c-ref"><span class="m-ref">A4</span></td><td class="c-text" dir="auto">Collect raffle prizes from local shops</td><td class="c-owner"><b class="m-owner" dir="auto">Ingrid Solberg</b></td><td class="c-due"><span class="m-due">20 Nov 2026</span></td><td class="c-item">5</td></tr>
+</tbody></table></section>
+<section class="m-close">
+<p class="m-closed">The meeting closed at <bdi dir="ltr">19:20</bdi>.</p><p class="m-next"><span class="m-k">Next meeting</span><span class="m-v">Wednesday, 13 January 2027<span class="m-dot"> · </span><bdi dir="ltr">18:00</bdi><span class="m-dot"> · </span><span dir="auto">Oakfield Primary School, Year 4 classroom</span></span></p>
+<div class="m-sign"><p class="m-sign-h">Signed as a true record</p><div class="m-sigs"><div class="m-sig"><span class="m-sigline"></span><b class="m-signame" dir="auto">Zoë Marchetti</b><span class="m-sigrole">Chair</span><span class="m-datebox"><i>Date signed</i><span class="m-sigline"></span></span></div><div class="m-sig"><span class="m-sigline"></span><b class="m-signame" dir="auto">Rajan Patel</b><span class="m-sigrole">Secretary</span><span class="m-datebox"><i>Date signed</i><span class="m-sigline"></span></span></div></div></div>
+</section>
+</article>
+<script>(function(){var d=document.documentElement;function ok(){d.setAttribute('data-fit','ok');}if(document.fonts&&document.fonts.ready)document.fonts.ready.then(ok,ok);else ok();addEventListener('load',function(){if(document.fonts)document.fonts.ready.then(ok,ok);});})();</script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "minutes-md",
+  "displayName": "Minutes MD",
+  "version": "0.1.0",
+  "description": "Turn rough meeting notes into clean, signed-off minutes. Numbered items, motions and votes, a decisions register, an action table and a signature block. Install: /plugin marketplace add isatimur/minutes-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/minutes-md/",
+  "repository": "https://github.com/isatimur/minutes-md",
+  "license": "MIT",
+  "keywords": ["meeting-minutes", "markdown", "documents", "agent-skill", "claude-code", "claude-skill"]
+}

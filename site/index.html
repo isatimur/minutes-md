@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minutes MD · Turn rough meeting notes into clean, signed-off minutes.</title>
+<meta name="description" content="Turn rough meeting notes into clean, signed-off minutes. An open-source agent skill and zero-dependency Node CLI: numbered items, motions and votes, a decisions register, an action table and a signature block.">
+<link rel="canonical" href="https://isatimur.github.io/minutes-md/">
+<meta name="theme-color" content="#0b211b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Minutes MD">
+<meta property="og:description" content="Turn rough meeting notes into clean, signed-off minutes.">
+<meta property="og:url" content="https://isatimur.github.io/minutes-md/">
+<meta property="og:image" content="https://isatimur.github.io/minutes-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Minutes MD: Turn rough meeting notes into clean, signed-off minutes. Three pages of minutes fanned out on a green table.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=Hanken+Grotesk:wght@400;500;700&amp;family=DM+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="minutes-md home">minutes-md</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="#examples">Examples</a></li>
+        <li><a href="https://github.com/isatimur/minutes-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="kicker">Open-source agent skill · MIT</p>
+        <h1>Turn rough meeting notes into clean, <em>signed-off</em> minutes.</h1>
+        <p class="lede">Tell your coding agent what happened in the meeting. It writes the minutes: numbered items, motions with their votes, a decisions register, an action table and a place for the chair and secretary to sign.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Install the skill</a>
+          <a class="btn btn-quiet" href="https://github.com/isatimur/minutes-md">Read the source</a>
+        </div>
+        <p class="one-liner"><code>npx skills add isatimur/minutes-md</code></p>
+        <ul class="proof">
+          <li>5 themes</li>
+          <li>A4 and US Letter</li>
+          <li>Right to left too</li>
+        </ul>
+      </div>
+      <div class="fan">
+        <a class="f-back" href="examples/fernhill-residents-club.html"><img src="shots/club.jpg" width="1190" height="1683" alt="Page one of the example minutes in the club theme: a navy band with a gold monogram, and marginal headings beside each item"></a>
+        <a class="f-mid" href="examples/fernhill-residents-startup.html"><img src="shots/startup.jpg" width="1190" height="1683" alt="Page one of the example minutes in the startup theme: a large black Minutes title, lime tags and a vote bar"></a>
+        <a class="f-front" href="examples/fernhill-residents-residents.html"><img src="shots/residents.jpg" width="1190" height="1683" alt="Page one of the example minutes in the residents theme: a deep green banner with a yellow sun, number badges and soft rounded type"></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="light" aria-labelledby="pair-title">
+    <div class="wrap">
+      <p class="kicker">Notes in, minutes out</p>
+      <h2 id="pair-title">You write what happened. The page does the rest.</h2>
+      <p class="section-lede">The notes live in one small file: plain YAML, or Markdown with YAML at the top. This is a motion from the example file, and the same motion on the page.</p>
+      <div class="pair">
+        <div>
+          <p class="arrow">minutes.md</p>
+<pre class="code"><code><span class="k">  - title:</span> Treasurer's report
+    <span class="k">discussion:</span> |
+      <span class="c"># Priya's report is left out here</span>
+    <span class="k">motions:</span>
+      - <span class="k">motion:</span> That the association spends up to £350 on hired lights for the December street party.
+        <span class="k">mover:</span> Aisha Bello
+        <span class="k">seconder:</span> Tomasz Kowalski
+        <span class="k">for:</span> 6
+        <span class="k">against:</span> 1
+        <span class="k">abstain:</span> 1</code></pre>
+        </div>
+        <div>
+          <p class="arrow">The page</p>
+          <div class="sheet-shot"><img src="shots/crop-motion.jpg" width="899" height="207" loading="lazy" alt="The motion on the page in the residents theme: moved by Aisha Bello, seconded by Tomasz Kowalski, carried, with a bar showing 6 for, 1 against and 1 abstained"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <p class="kicker">How it works</p>
+      <h2 id="how-title">Three steps. No template to fill in.</h2>
+      <ol class="steps">
+        <li>
+          <h3>Tell your agent</h3>
+          <p>Paste your rough notes. The agent asks for what is missing: the vote counts, an owner for each action, a date.</p>
+          <p class="ask">“Make minutes of tonight’s committee meeting from these notes. Use the warm theme.”</p>
+        </li>
+        <li>
+          <h3>It checks the gaps</h3>
+          <p>The checker is the secretary’s second pair of eyes. It flags what a careful reader would flag, and it never guesses.</p>
+<pre class="term"><span class="p">$</span> npx github:isatimur/minutes-md validate rough-notes.md
+<span class="w">warning:</span> the quorum is 5 but 3 people were present
+<span class="w">warning:</span> item 1: action 1 ("Report the lamps to the council") has no owner
+<span class="w">warning:</span> item 1: action 2 ("Check the timer box with the cafe owner") has no due date
+<span class="w">warning:</span> item 2: motion 1 has no seconder</pre>
+        </li>
+        <li>
+          <h3>You get the minutes</h3>
+          <p>One HTML file to print or save as PDF, and the action list as CSV for your tracker. Votes above the number of people present stop the render.</p>
+<pre class="term"><span class="p">$</span> npx github:isatimur/minutes-md validate votes.md
+<span class="e">error:</span> votes.md: 1 problem
+  - item 1: motion 1: 3 votes are recorded (for 3, against 0, abstained 0) but only 2 people were present</pre>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="light" aria-labelledby="page-title">
+    <div class="wrap">
+      <p class="kicker">On the page</p>
+      <h2 id="page-title">Everything a secretary signs off.</h2>
+      <p class="section-lede">Every piece below is cut from the real output of the engine. Carried motions and plain decisions land in the register. Every action lands in the table.</p>
+      <div class="crops">
+        <figure>
+          <div class="sheet-shot"><img src="shots/crop-decisions.jpg" width="966" height="375" loading="lazy" alt="A decisions register in the parish theme: references D1 to D4, the item number, the decision and the vote"></div>
+          <figcaption><b>Decisions register.</b> Each decision has a reference, its item and its vote. Carried motions are entered for you.</figcaption>
+        </figure>
+        <figure>
+          <div class="sheet-shot"><img src="shots/crop-actions.jpg" width="966" height="372" loading="lazy" alt="An action table in the startup theme: references A1 to A5, the action, a black owner pill, the due date and the item"></div>
+          <figcaption><b>Action table.</b> One owner and one due date each. A missing one prints as “Owner needed”, so nobody misses it.</figcaption>
+        </figure>
+        <figure class="wide">
+          <div class="sheet-shot"><img src="shots/crop-sign.jpg" width="966" height="477" loading="lazy" alt="The close of the minutes in the residents theme: the next meeting, then Signed as a true record, with the chair and the secretary each over a signature line and a date line"></div>
+          <figcaption><b>Sign-off.</b> The chair and the secretary sign and date at the foot. The page also shows the next meeting and says whether the quorum was met.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="themes" aria-labelledby="themes-title">
+    <div class="wrap">
+      <p class="kicker">Themes</p>
+      <h2 id="themes-title">One set of notes. Five ways to wear them.</h2>
+      <p class="section-lede">Each theme has its own type and its own layout, not just a new colour. Open a page to see all of the minutes.</p>
+      <div class="themes">
+        <figure>
+          <a class="shot" href="examples/fernhill-residents-parish.html"><img src="shots/parish.jpg" width="1190" height="1683" loading="lazy" alt="Parish theme: centred heading over a double rule, Roman numerals and small capitals in wine red"></a>
+          <figcaption><b>Parish</b> A formal register for councils with standing orders. <code>--theme parish</code></figcaption>
+        </figure>
+        <figure>
+          <a class="shot" href="examples/fernhill-residents-startup.html"><img src="shots/startup.jpg" width="1190" height="1683" loading="lazy" alt="Startup theme: a large tight sans title, mono numbers, a lime motion tag and a vote bar"></a>
+          <figcaption><b>Startup</b> A crisp board memo with a vote bar on every motion. <code>--theme startup</code></figcaption>
+        </figure>
+        <figure>
+          <a class="shot" href="examples/fernhill-residents-residents.html"><img src="shots/residents.jpg" width="1190" height="1683" loading="lazy" alt="Residents theme: a green banner with a yellow sun, pill-shaped name tags and round number badges"></a>
+          <figcaption><b>Residents</b> A warm newsletter for neighbours and parents. <code>--theme residents</code></figcaption>
+        </figure>
+        <figure>
+          <a class="shot" href="examples/fernhill-residents-register.html"><img src="shots/register.jpg" width="1190" height="1683" loading="lazy" alt="Register theme: all monospace, a boxed form header with a red draft stamp, black clause bars and paragraphs numbered 1.1 and 1.2"></a>
+          <figcaption><b>Register</b> Numbered clauses for minutes people cite by paragraph. <code>--theme register</code></figcaption>
+        </figure>
+        <figure>
+          <a class="shot" href="examples/fernhill-residents-club.html"><img src="shots/club.jpg" width="1190" height="1683" loading="lazy" alt="Club theme: a navy band with a gold monogram ring, member lists that run on as sentences and marginal headings"></a>
+          <figcaption><b>Club</b> A secretary’s minute book with marginal headings. <code>--theme club</code></figcaption>
+        </figure>
+        <figure>
+          <a class="shot" href="examples/najma-trustees-parish.html"><img src="shots/rtl.jpg" width="1190" height="1683" loading="lazy" alt="Arabic minutes of a trustees meeting in the parish theme, set right to left with the numerals on the right"></a>
+          <figcaption><b>Any script</b> Arabic, Hebrew, Persian and Urdu run right to left. CJK and Cyrillic work too. <code>lang: ar</code></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="install" class="light" aria-labelledby="install-title">
+    <div class="wrap">
+      <p class="kicker">Install</p>
+      <h2 id="install-title">Pick the way you work.</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre>/plugin marketplace add isatimur/minutes-md
+/plugin install minutes-md@minutes-md</pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre>npx skills add isatimur/minutes-md</pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre>npx github:isatimur/minutes-md render minutes.md --out minutes.html
+npx github:isatimur/minutes-md actions minutes.md --format csv</pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install. Playwright is optional, for PDF export.</p>
+    </div>
+  </section>
+
+  <section id="examples" class="dark-2" aria-labelledby="ex-title">
+    <div class="wrap">
+      <p class="kicker">Examples</p>
+      <h2 id="ex-title">Six made-up meetings to open and read.</h2>
+      <p class="section-lede">Every person, place and number is invented. Each card links to the rendered minutes and to the source file.</p>
+      <ul class="examples">
+        <li>
+          <span class="tag">Residents theme</span>
+          <h3>Residents’ association</h3>
+          <p>A committee, a broken street light, a £350 vote and a winter street party.</p>
+          <p class="links"><a href="examples/fernhill-residents-residents.html">Open the minutes</a> <a href="https://github.com/isatimur/minutes-md/blob/main/examples/fernhill-residents.md">Source</a></p>
+        </li>
+        <li>
+          <span class="tag">Club theme</span>
+          <h3>School PTA</h3>
+          <p>An autumn term meeting: reading volunteers, a raffle question and the Christmas fair budget.</p>
+          <p class="links"><a href="examples/oakfield-pta-club.html">Open the minutes</a> <a href="https://github.com/isatimur/minutes-md/blob/main/examples/oakfield-pta.md">Source</a></p>
+        </li>
+        <li>
+          <span class="tag">Startup theme</span>
+          <h3>Startup board</h3>
+          <p>A quarterly board: runway, a hiring plan, two motions and a split vote.</p>
+          <p class="links"><a href="examples/northwind-board-startup.html">Open the minutes</a> <a href="https://github.com/isatimur/minutes-md/blob/main/examples/northwind-board.md">Source</a></p>
+        </li>
+        <li>
+          <span class="tag">Register theme</span>
+          <h3>Allotment society AGM</h3>
+          <p>Accounts, a rent rise and three elections, each a motion with its vote.</p>
+          <p class="links"><a href="examples/lowfield-allotments-agm-register.html">Open the minutes</a> <a href="https://github.com/isatimur/minutes-md/blob/main/examples/lowfield-allotments-agm.md">Source</a></p>
+        </li>
+        <li>
+          <span class="tag">Parish theme · Arabic</span>
+          <h3>Non-profit trustees</h3>
+          <p>A trustees meeting in Arabic, set right to left, with a scholarship motion.</p>
+          <p class="links"><a href="examples/najma-trustees-parish.html">Open the minutes</a> <a href="https://github.com/isatimur/minutes-md/blob/main/examples/najma-trustees.md">Source</a></p>
+        </li>
+        <li>
+          <span class="tag">Club theme · gaps on purpose</span>
+          <h3>Rough notes</h3>
+          <p>Short notes with an action that has no owner and a motion nobody seconded. See what the checker flags.</p>
+          <p class="links"><a href="examples/rough-notes-club.html">Open the minutes</a> <a href="https://github.com/isatimur/minutes-md/blob/main/examples/rough-notes.md">Source</a></p>
+        </li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark">minutes-md</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/minutes-md">Source on GitHub</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>
