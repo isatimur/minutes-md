@@ -24,6 +24,7 @@ body{background:#e4e3df;padding:36px 12px 20px;min-height:100vh}
 .m-people{display:flex;flex-wrap:wrap}
 .m-motion,.m-sig,.m-close,.m-table tr,.m-decs li,.m-acts li,.m-meta>div,.m-list li{break-inside:avoid}
 .doc[dir=rtl] *{letter-spacing:0!important;text-transform:none!important;font-style:normal!important;font-variant:normal!important}
+.doc[dir=rtl] *{font-variant-numeric:lining-nums!important}
 .m-missing{color:#b3261e}
 .m-ref,.m-owner,.m-due,.m-tag{white-space:nowrap}
 .m-item>.m-item-h,.m-reg>h2,.m-people h2{break-after:avoid}
@@ -198,7 +199,7 @@ function minutes(doc, theme, paper) {
     [L.chair, m.chair ? `<span dir="auto">${esc(m.chair)}</span>` : ''],
     [L.secretary, m.secretary ? `<span dir="auto">${esc(m.secretary)}</span>` : ''],
   ].filter(([, v]) => v);
-  const quorum = m.quorum ? `<p class="m-quorum"><span class="m-k">${esc(L.quorum)}</span> <bdi>${num(m.quorum)}</bdi> · ${m.present.length >= num(m.quorum) ? esc(L.quorumMet) : esc(L.quorumNotMet)} (<bdi>${m.present.length}</bdi> ${esc(String(L.present).toLowerCase())})</p>` : '';
+  const quorum = m.quorum ? `<p class="m-quorum"><span class="m-k">${esc(L.quorum)}</span> <bdi>${num(m.quorum)}</bdi> · ${m.present.length >= num(m.quorum) ? esc(L.quorumMet) : esc(L.quorumNotMet)} (<bdi>${m.present.length}</bdi> ${esc(L.quorumPresent)})</p>` : '';
   const status = m.status ? `<p class="m-status m-status-${esc(m.status)}">${esc(m.status === 'approved' ? L.approved : L.draft)}</p>` : '';
   return `<article class="doc theme-${theme.id}" lang="${esc(lang)}" dir="${langDir(lang)}" style="--w:${paper.w}mm;--h:${paper.h}mm;--pad:${paper.margin}">
 <header class="m-head">
