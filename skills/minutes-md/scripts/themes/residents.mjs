@@ -70,7 +70,7 @@ export default {
 .theme-residents .m-bar .f{background:${PINE};border-radius:99px}
 .theme-residents .m-bar .x{background:${SAGE_DK}}
 .theme-residents .m-bar .a{background:${CORAL};border-radius:99px}
-.theme-residents .m-decs li{position:relative;display:flex;align-items:baseline;gap:2.4mm;background:${SAGE};border-radius:3mm;margin-top:3mm;padding:2.6mm 3.6mm 2.6mm 12mm}
+.theme-residents .m-decs li{position:relative;display:flex;align-items:baseline;gap:2.4mm;background:${SAGE};border-radius:3mm;margin-top:3mm;padding:2.6mm 3.6mm;padding-inline-start:12mm}
 .theme-residents .m-decs li::before{content:"";position:absolute;inset-inline-start:3.6mm;top:2.7mm;width:5.4mm;height:5.4mm;border-radius:50%;background:${PINE}}
 .theme-residents .m-decs li::after{content:"";position:absolute;inset-inline-start:5.7mm;top:3.7mm;width:1.4mm;height:2.7mm;border:solid #fff;border-width:0 .55mm .55mm 0;transform:rotate(45deg)}
 .theme-residents .m-decs .m-ref{order:9}

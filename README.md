@@ -95,7 +95,7 @@ Set `PLAYWRIGHT_PATH` if Playwright is installed where Node cannot find it. See 
 
 ## More agent skills
 
-[presentation-md](https://github.com/isatimur/presentation-md) (slide decks), [menu-md](https://github.com/isatimur/menu-md) (menus), [invoice-md](https://github.com/isatimur/invoice-md) (invoices) and [certificate-md](https://github.com/isatimur/certificate-md) (certificates).
+[agenda-md](https://github.com/isatimur/agenda-md) (meeting agendas, the sister of minutes-md), [presentation-md](https://github.com/isatimur/presentation-md) (slide decks), [menu-md](https://github.com/isatimur/menu-md) (menus), [invoice-md](https://github.com/isatimur/invoice-md) (invoices) and [certificate-md](https://github.com/isatimur/certificate-md) (certificates).
 
 ## License
 

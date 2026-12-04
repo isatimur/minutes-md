@@ -41,7 +41,7 @@ export default {
 .theme-parish .m-no{position:absolute;inset-inline-start:0;top:-.5mm;width:13mm;font-family:${DISPLAY};font-size:17pt;font-weight:600;line-height:1;color:${WINE};font-variant-numeric:lining-nums}
 .theme-parish .m-item-t{display:block;font-family:${DISPLAY};font-weight:700;font-variant:small-caps;letter-spacing:.07em;font-size:13.5pt;line-height:1.2;margin-bottom:2mm}
 .theme-parish .m-disc{text-align:justify;hyphens:auto}
-.theme-parish .m-motion{margin-top:3.2mm;padding:.4mm 0 .4mm 4.5mm;border-inline-start:1.5px solid ${WINE}}
+.theme-parish .m-motion{margin-top:3.2mm;padding:.4mm 0;padding-inline-start:4.5mm;border-inline-start:1.5px solid ${WINE}}
 .theme-parish .m-tag{font-variant:small-caps;letter-spacing:.14em;color:${WINE};font-weight:600;margin-inline-end:2.5mm;font-size:10.5pt}
 .theme-parish .m-motion-x{font-style:italic}
 .theme-parish .m-motion-by{font-size:9.8pt;color:${SOFT};margin-top:.6mm}
