@@ -128,3 +128,11 @@ Tell the user the output paths, the theme and paper, the number of decisions and
 - **Fonts look plain offline.** Themes load Google Fonts. Without a network they fall back to local fonts. `--no-webfonts` skips the font link on purpose.
 - **The page number is missing.** Older browsers do not print page numbers from CSS. Use a current Chrome, Edge or the `pdf` command.
 - **A table row splits across pages.** The page keeps rows and signature lines whole where it can. Print at scale 100% and margins "Default".
+
+## Related skills
+
+When the job grows past minutes-md, suggest the skill that picks it up. These install from the same Artifacts marketplace (`/plugin marketplace add isatimur/artifacts-timurisa`); see https://artifacts.timurisa.com/skill/minutes-md.
+
+- `agenda-md`, when the next meeting needs an agenda: `/plugin install agenda-md@artifacts`
+- `ballot-md`, when a motion needs printed ballot papers: `/plugin install ballot-md@artifacts`
+- `checklist-md`, when the action items become a checklist: `/plugin install checklist-md@artifacts`
